@@ -35,19 +35,19 @@ A(T)=\left(\frac{2\pi m_e kT}{h^2}\right)^{3/2}.
 氢原子的电离平衡为：
 
 ```math
-\frac{N_1N_e}{N_0}=A(T)e^{-\chi_{0,1}/kT}, \qquad \chi_{0,1}=13.5984\ {\rm eV}.
+\frac{N_1N_e}{N_0}=A(T)e^{-\chi_{0,1}/kT}, \qquad \chi_{0,1}=13.5984\ {\mathrm{eV}}.
 ```
 
 负氢离子的形成平衡为：
 
 ```math
-\frac{N_-}{N_0N_e}=\frac{1}{4A(T)}e^{\chi_-/kT}, \qquad \chi_-=0.7542\ {\rm eV}.
+\frac{N_-}{N_0N_e}=\frac{1}{4A(T)}e^{\chi_-/kT}, \qquad \chi_-=0.7542\ {\mathrm{eV}}.
 ```
 
 Boltzmann 公式给出：
 
 ```math
-\frac{N_{0,2}}{N_0}=4e^{-E_{21}/kT}, \qquad E_{21}=E_{0,2}-E_{0,1}=10.1988\ {\rm eV}.
+\frac{N_{0,2}}{N_0}=4e^{-E_{21}/kT}, \qquad E_{21}=E_{0,2}-E_{0,1}=10.1988\ {\mathrm{eV}}.
 ```
 
 相除得：
@@ -75,7 +75,7 @@ N_e\simeq\sqrt{A(T)N_H}\,e^{-\chi_{0,1}/(2kT)}.
 代入可得：
 
 ```math
-\boxed{ \frac{N_-}{N_{0,2}} \simeq\frac{\sqrt{N_H}}{16\sqrt{A(T)}} \exp\left[\frac{\chi_-+E_{21}-\chi_{0,1}/2}{kT}\right] \propto\sqrt{N_H}\,T^{-3/4}e^{4.154\,{\rm eV}/kT}. }
+\boxed{ \frac{N_-}{N_{0,2}} \simeq\frac{\sqrt{N_H}}{16\sqrt{A(T)}} \exp\left[\frac{\chi_-+E_{21}-\chi_{0,1}/2}{kT}\right] \propto\sqrt{N_H}\,T^{-3/4}e^{4.154\,{\mathrm{eV}}/kT}. }
 ```
 
 因此，在这一近似范围内，即使考虑降温导致自由电子减少，H- 与 n=2 氢的数目比仍随降温增大。
@@ -89,7 +89,7 @@ Balmer 短波侧多出 n=2 氢原子的光电离吸收；H- 的光脱附吸收�
 在同一个大气深度，示意写为：
 
 ```math
-\kappa_b=\kappa_{{\rm H},b}+\kappa_{H^-},\qquad \kappa_r=\kappa_{{\rm H},r}+\kappa_{H^-}.
+\kappa_b=\kappa_{{\mathrm{H}},b}+\kappa_{H^-},\qquad \kappa_r=\kappa_{{\mathrm{H}},r}+\kappa_{H^-}.
 ```
 
 这里 κH 包含模型保留的氢原子光电离和电子—质子自由—自由吸收。两侧极限中的 κH- 相同，并不意味着它在整个光学波段为常数。
@@ -97,7 +97,7 @@ Balmer 短波侧多出 n=2 氢原子的光电离吸收；H- 的光脱附吸收�
 若记 Balmer 边增加的不透明度为 ΔκB=κH,b-κH,r，则：
 
 ```math
-\boxed{ \frac{\kappa_b}{\kappa_r} =1+\frac{\Delta\kappa_B}{\kappa_{{\rm H},r}+\kappa_{H^-}}. }
+\boxed{ \frac{\kappa_b}{\kappa_r} =1+\frac{\Delta\kappa_B}{\kappa_{{\mathrm{H}},r}+\kappa_{H^-}}. }
 ```
 
 在其他项固定的比较中，增加平滑的 H- 背景会使这个比值更接近1。实际降温时，各项都在变化，需要数值求解；这条公式给出的是机制，而非完整温度曲线。
@@ -105,7 +105,7 @@ Balmer 短波侧多出 n=2 氢原子的光电离吸收；H- 的光脱附吸收�
 数目比也不等于不透明度比。例如束缚—自由吸收之比还包含截面：
 
 ```math
-\frac{\alpha_{H^-,\rm bf}}{\alpha_{2,\rm bf}} \simeq\frac{N_-}{N_{0,2}}\frac{\sigma_-}{\sigma_2}.
+\frac{\alpha_{H^-,\mathrm{bf}}}{\alpha_{2,\mathrm{bf}}} \simeq\frac{N_-}{N_{0,2}}\frac{\sigma_-}{\sigma_2}.
 ```
 
 在LTE下、相同频率处，两项共同的受激修正因子在该比值中抵消。
@@ -135,7 +135,7 @@ F_\nu\simeq\pi B_\nu[T(\tau_\nu=2/3)].
 采用柱质量 m 作为深度坐标：
 
 ```math
-P_g=gm,\qquad T^4(m)=\frac34T_*^4\left(\kappa_{\rm ref}m+\frac23\right).
+P_g=gm,\qquad T^4(m)=\frac34T_*^4\left(\kappa_{\mathrm{ref}}m+\frac23\right).
 ```
 
 每层联立 Saha–Boltzmann 方程、电荷守恒和气体状态方程，计算连续吸收，取 LTE 真吸收源函数 Sν=Bν(T)，再求出射通量：

@@ -29,13 +29,13 @@ r_\lambda=\frac{F_\lambda}{F_c},\quad R_\lambda=1-r_\lambda,\quad W_\lambda=\int
 令归一化线深为 $`R`$，仪器响应为 $`G`$，满足 $`\int G(x)\,dx=1`$。在连续谱近似为常数时，卷积后
 
 ```math
-R_{\rm obs}(\lambda)=1-\frac{\int F(t)G(\lambda-t)\,dt}{F_c} =\int R(t)G(\lambda-t)\,dt .
+R_{\mathrm{obs}}(\lambda)=1-\frac{\int F(t)G(\lambda-t)\,dt}{F_c} =\int R(t)G(\lambda-t)\,dt .
 ```
 
 先对观测波长积分，再交换积分次序，
 
 ```math
-W_{\rm obs}=\int R(t)\left[\int G(\lambda-t)\,d\lambda\right]dt =\int R(t)\,dt=W_{\rm true}.
+W_{\mathrm{obs}}=\int R(t)\left[\int G(\lambda-t)\,d\lambda\right]dt =\int R(t)\,dt=W_{\mathrm{true}}.
 ```
 
 若只积分线心附近，方括号就可能小于 1。这也是展宽后要重新检查积分窗口的原因。
@@ -371,10 +371,10 @@ s_r=\frac{\mathcal N_{r+1}}{\mathcal N_r} =\frac{2U_{r+1}}{N_eU_r} \left(\frac{2
 若只需考虑中性、一次和二次电离，逐级相乘再相加，
 
 ```math
-\mathcal N_X=\mathcal N_0(1+s_0+s_0s_1),\qquad \log\epsilon_X=12+\log(\mathcal N_X/\mathcal N_{\rm H}).
+\mathcal N_X=\mathcal N_0(1+s_0+s_0s_1),\qquad \log\epsilon_X=12+\log(\mathcal N_X/\mathcal N_{\mathrm{H}}).
 ```
 
-若实测的是一次电离线，可先用 $`\mathcal N_0=\mathcal N_1/s_0`$。这里 $`\mathcal N_{\rm H}`$ 为全部氢核柱密度。
+若实测的是一次电离线，可先用 $`\mathcal N_0=\mathcal N_1/s_0`$。这里 $`\mathcal N_{\mathrm{H}}`$ 为全部氢核柱密度。
 
 ### 两种温度分别怎么测？
 
@@ -389,13 +389,13 @@ s_r=\frac{\mathcal N_{r+1}}{\mathcal N_r} =\frac{2U_{r+1}}{N_eU_r} \left(\frac{2
 把课件中的碳和铁分别作为 1、2，平方速度相减，
 
 ```math
-\zeta_{\rm C}^2-\zeta_{\rm Fe}^2= 2R_{\rm gas}T\left(\frac1{\mu_{\rm C}}-\frac1{\mu_{\rm Fe}}\right).
+\zeta_{\mathrm{C}}^2-\zeta_{\mathrm{Fe}}^2= 2R_{\mathrm{gas}}T\left(\frac1{\mu_{\mathrm{C}}}-\frac1{\mu_{\mathrm{Fe}}}\right).
 ```
 
-这里 $`\mu`$ 为摩尔质量，$`R_{\rm gas}/\mu=k_B/m`$。再将两式分别乘摩尔质量相减，热运动项消去，
+这里 $`\mu`$ 为摩尔质量，$`R_{\mathrm{gas}}/\mu=k_B/m`$。再将两式分别乘摩尔质量相减，热运动项消去，
 
 ```math
-\xi_t^2=\frac{\mu_{\rm Fe}\zeta_{\rm Fe}^2-\mu_{\rm C}\zeta_{\rm C}^2} {\mu_{\rm Fe}-\mu_{\rm C}} .
+\xi_t^2=\frac{\mu_{\mathrm{Fe}}\zeta_{\mathrm{Fe}}^2-\mu_{\mathrm{C}}\zeta_{\mathrm{C}}^2} {\mu_{\mathrm{Fe}}-\mu_{\mathrm{C}}} .
 ```
 
 若得到负的平方速度，应检查测量误差和两种原子共用同一温度及湍流的假设。
@@ -403,7 +403,7 @@ s_r=\frac{\mathcal N_{r+1}}{\mathcal N_r} =\frac{2U_{r+1}}{N_eU_r} \left(\frac{2
 **激发温度**来自能级布居。对同一电离级，若布居服从玻尔兹曼分布，则
 
 ```math
-\ln\frac{\mathcal N_i}{g_i}=\text{常数}-\frac{E_i}{k_BT_{\rm exc}} .
+\ln\frac{\mathcal N_i}{g_i}=\text{常数}-\frac{E_i}{k_BT_{\mathrm{exc}}} .
 ```
 
 以激发能为横轴，拟合直线斜率即可得到激发温度。两种温度描述的物理过程不同，在局部热动平衡下才预期一致。
@@ -411,10 +411,10 @@ s_r=\frac{\mathcal N_{r+1}}{\mathcal N_r} =\frac{2U_{r+1}}{N_eU_r} \left(\frac{2
 课件第 306 页略去了具体反演。取 $`E_j>E_i`$，两式相减消去配分函数与总柱密度，
 
 ```math
-\ln\frac{\mathcal N_i/g_i}{\mathcal N_j/g_j} =\frac{E_j-E_i}{k_BT_{\rm exc}},\qquad T_{\rm exc}=\frac{E_j-E_i}{k_B\ln[(\mathcal N_i g_j)/(\mathcal N_j g_i)]}.
+\ln\frac{\mathcal N_i/g_i}{\mathcal N_j/g_j} =\frac{E_j-E_i}{k_BT_{\mathrm{exc}}},\qquad T_{\mathrm{exc}}=\frac{E_j-E_i}{k_B\ln[(\mathcal N_i g_j)/(\mathcal N_j g_i)]}.
 ```
 
-若用常用对数作图，斜率为 $`-1/(k_BT_{\rm exc}\ln10)`$。能量用 eV 时约为 $`-5040/T_{\rm exc}`$。同一多重线内能量太接近，因此测温要选激发能有足够差别的多组谱线。
+若用常用对数作图，斜率为 $`-1/(k_BT_{\mathrm{exc}}\ln10)`$。能量用 eV 时约为 $`-5040/T_{\mathrm{exc}}`$。同一多重线内能量太接近，因此测温要选激发能有足够差别的多组谱线。
 
 ## 5. 氢线为什么要单独处理？（§6.4，页 307–313）
 
@@ -542,10 +542,10 @@ W_n\simeq\int n_{0,2}(h)\left[\int\alpha_\lambda(h)\,d\lambda\right]dh \simeq\ma
 \bar N_e=\frac{\pi e^2\lambda_n^2 f_{2n}}{m_ec^2C_{2,s}R_c^{3/2}} \frac{W_s^{5/2}}{W_n}.
 ```
 
-**均匀层厚度的补充推导。** 若已知温度且可用局部热动平衡，定义 $`\Phi_{\rm H}(T)=n_pN_e/n_{\rm H^0}`$ 为氢的萨哈因子。先求 $`n_{\rm H^0}=n_pN_e/\Phi_{\rm H}`$，再用玻尔兹曼公式，
+**均匀层厚度的补充推导。** 若已知温度且可用局部热动平衡，定义 $`\Phi_{\mathrm{H}}(T)=n_pN_e/n_{\mathrm{H^0}}`$ 为氢的萨哈因子。先求 $`n_{\mathrm{H^0}}=n_pN_e/\Phi_{\mathrm{H}}`$，再用玻尔兹曼公式，
 
 ```math
-n_{0,2}=n_{\rm H^0}\frac{g_2}{U_{\rm H^0}}e^{-E_{21}/(k_BT)},\quad L=\frac{\mathcal N_{0,2}\Phi_{\rm H}U_{\rm H^0}}{n_pN_eg_2} e^{E_{21}/(k_BT)} .
+n_{0,2}=n_{\mathrm{H^0}}\frac{g_2}{U_{\mathrm{H^0}}}e^{-E_{21}/(k_BT)},\quad L=\frac{\mathcal N_{0,2}\Phi_{\mathrm{H}}U_{\mathrm{H^0}}}{n_pN_eg_2} e^{E_{21}/(k_BT)} .
 ```
 
 只有氢电离主导电子来源时才可再取 $`n_p\simeq N_e`$。若没有温度、布居或等价的额外信息，仅凭两个等值宽度无法唯一确定层厚。
